@@ -1,24 +1,24 @@
-import logo from './logo.svg';
+import React from "react";
+import { ApiProvider } from "./context/ApiContext";
+import Vizsga from "./components/Vizsga";
+import "bootstrap/dist/css/bootstrap.min.css";
 import './App.css';
 
 function App() {
   return (
+    <ApiProvider>
     <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
+      <header>
+      <h1>Szótár</h1>
       </header>
+      <div className="tartalom"> 
+      <h2>Szavak</h2>
+      <div className="vizsga">
+      <Vizsga/>
+      </div>
+      </div>
     </div>
+    </ApiProvider>
   );
 }
 
